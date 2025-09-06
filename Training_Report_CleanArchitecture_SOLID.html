@@ -1,0 +1,103 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<title>تقرير التدريب — الأنظمة الموثوقة (Clean Architecture & SOLID)</title>
+<style>
+  body { font-family: 'Segoe UI', Tahoma, Arial, sans-serif; line-height: 1.9; margin: 40px; color: #1a1a1a; }
+  h1,h2,h3 { margin: 0.6em 0 0.3em; }
+  h1 { font-size: 28px; color: #0f766e; }
+  h2 { font-size: 22px; color: #0e7490; border-right: 4px solid #0e7490; padding-right: 10px; }
+  h3 { font-size: 18px; color: #155e75; }
+  p { margin: 0.4em 0 0.8em; }
+  ul { margin: 0.2em 0 1em 0; }
+  code, pre { background: #f6f8fa; padding: 3px 6px; border-radius: 6px; }
+  .meta { background: #f0fdfa; border: 1px solid #99f6e4; padding: 12px 14px; border-radius: 10px; }
+  .section { margin-bottom: 22px; }
+  .small { color: #475569; font-size: 14px; }
+  a { color: #0ea5e9; text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  .kbd { background:#f1f5f9;padding:2px 6px;border-radius:6px;border:1px solid #e2e8f0 }
+</style>
+</head>
+<body>
+
+<h1>تقرير التدريب — <span class="small">الأنظمة الموثوقة (Clean Architecture & SOLID)</span></h1>
+
+<div class="meta">
+  <strong>اسم التدريب:</strong> تطوير الأنظمة الموثوقة باستخدام Clean Architecture و SOLID<br>
+  <strong>الفترة:</strong> 2024 — تدريب عملي مكثف<br>
+  <strong>الدور:</strong> سيف الدين كومي — مطوّر واجهة خلفية (Back-End)<br>
+</div>
+
+<div class="section">
+  <h2>ملخص تنفيذي</h2>
+  <p>خلال فترة التدريب في مجال <strong>الأنظمة الموثوقة</strong>، تم التركيز على تطبيق مبادئ <strong>Clean Architecture</strong> و<strong>SOLID Principles</strong>. 
+  الهدف الأساسي كان اكتساب مهارات كتابة كود نظيف ومنظم، يسهل صيانته وتطويره مع مرور الوقت، مع ضمان قابلية التوسع والاستقرار على مستوى الأنظمة البرمجية.</p>
+</div>
+
+<div class="section">
+  <h2>أهداف التدريب</h2>
+  <ul>
+    <li>فهم وتطبيق <strong>Clean Architecture</strong> في مشاريع عملية.</li>
+    <li>الالتزام بمبادئ <strong>SOLID</strong> لضمان مرونة وسهولة التوسع.</li>
+    <li>تطوير مهارات <strong>Refactoring</strong> لتحويل الكود إلى شكل نظيف ومنظم.</li>
+    <li>تعزيز مفهوم <strong>Separation of Concerns</strong> في البرمجة.</li>
+  </ul>
+</div>
+
+<div class="section">
+  <h2>المفاهيم والتقنيات المكتسبة</h2>
+  <h3>🔹 Clean Architecture</h3>
+  <ul>
+    <li>تنظيم المشروع في طبقات (Presentation, Application, Domain, Infrastructure).</li>
+    <li>فصل القواعد المنطقية عن التفاصيل التقنية.</li>
+    <li>اعتماد مبدأ <strong>Dependency Inversion</strong> لضمان الاستقلالية بين الطبقات.</li>
+    <li>مرونة استبدال أي طبقة دون التأثير على النظام ككل.</li>
+  </ul>
+
+  <h3>🔹 SOLID Principles</h3>
+  <ol>
+    <li><strong>S — Single Responsibility:</strong> كل كلاس مسؤول عن وظيفة واحدة فقط.</li>
+    <li><strong>O — Open/Closed:</strong> الكود قابل للتوسيع دون الحاجة لتعديله.</li>
+    <li><strong>L — Liskov Substitution:</strong> إمكانية استبدال الكائنات من نفس النوع دون مشاكل.</li>
+    <li><strong>I — Interface Segregation:</strong> تقسيم الواجهات الكبيرة إلى صغيرة متخصصة.</li>
+    <li><strong>D — Dependency Inversion:</strong> الاعتماد على التجريد بدلاً من التفاصيل.</li>
+  </ol>
+</div>
+
+<div class="section">
+  <h2>المهارات المكتسبة</h2>
+  <ul>
+    <li>كتابة <strong>Clean Code</strong> يسهل قراءته وصيانته.</li>
+    <li>إعادة هيكلة الكود (Refactoring) بشكل منهجي.</li>
+    <li>تصميم أنظمة قابلة للتوسع والتطوير المستقبلي.</li>
+    <li>تطبيق <strong>Dependency Injection</strong> لفصل الاعتمادات.</li>
+    <li>زيادة الإنتاجية وتقليل الأخطاء البرمجية الناتجة عن التشابك.</li>
+  </ul>
+</div>
+
+<div class="section">
+  <h2>التحديات</h2>
+  <ul>
+    <li>الالتزام الدائم بمبدأ <strong>Single Responsibility</strong> كان صعباً خاصة في البداية.</li>
+    <li>إعادة التفكير في التصميم ليتماشى مع <strong>Clean Architecture</strong> أخذ وقتاً إضافياً.</li>
+    <li>الحاجة إلى تعلم المزيد من <strong>Design Patterns</strong> لدعم مبادئ SOLID.</li>
+  </ul>
+</div>
+
+<div class="section">
+  <h2>خطة التحسين</h2>
+  <ul>
+    <li>الاستمرار في تطبيق <strong>Clean Architecture</strong> في المشاريع القادمة.</li>
+    <li>الاعتماد أكثر على <strong>Design Patterns</strong> مثل Repository وUnit of Work وMediator.</li>
+    <li>إضافة اختبارات (Unit & Integration Tests) لضمان استقرار الأنظمة.</li>
+    <li>المشاركة في مراجعة الكود (Code Review) مع الفرق الأخرى.</li>
+  </ul>
+</div>
+
+<p class="small">هذا التقرير يوضح المهارات المكتسبة من التدريب العملي في مجال الأنظمة الموثوقة، مع التركيز على Clean Architecture و SOLID.</p>
+
+</body>
+</html>
